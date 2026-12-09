@@ -1,20 +1,20 @@
 {
-  "name": "dora_search",
-  "package": "dora_search",
-  "version": "1.0.0",
-  "title": "مكتبة dora_search — مكتبة dora للغة APL للغة APL",
-  "description": "مكتبة dora للغة APL. كلمات عربية للغة APL تلف حزمة dora.",
-  "entry": "dora_search_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dora_search"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dora_search"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dora_search"
+ "name": "dora_search",
+ "package": "dora_search",
+ "version": "1.0.0",
+ "title": "مكتبة dora_search للغة APL",
+ "description": "مكتبة dora للغة APL. كلمات عربية للغة APL تلف حزمة dora.",
+ "entry": "dora_search_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dora_search"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dora_search"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dora_search"
 }
